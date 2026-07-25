@@ -187,7 +187,7 @@ And wanna know the best part about all these past 10 months with you is?? We hav
 
 And lastly...
 
-A very happy birthday to the prettiest, kindest, loveliest, cutest and bravest girl in the whole wide world. I hope you get everything you have ever wanted and much much more and you keep smiling forever and beyond.
+A very happy birthday to the prettiest, kindest, loveliest, cutest and bravest girl in the whole wide world. I hope you get everything you have ever wanted and much much more and you keep smiling forever and beyond even if I am not there to see it myself. I love you so so much, My sweet little Munchkin and I hope you have the best birthday ever.
 
 - Rishu❤️`
 ];
