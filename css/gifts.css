@@ -1,0 +1,266 @@
+/* =====================================
+   GIFT SECTION
+===================================== */
+
+#giftSection{
+
+    min-height:100vh;
+
+    text-align:center;
+
+    padding:120px 8%;
+
+}
+
+.giftSubtitle{
+
+    margin-bottom:70px;
+
+    color:#666;
+
+    font-size:1.2rem;
+
+}
+
+.giftGrid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+    gap:35px;
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+/* ===========================
+   LUXURY GIFT BOX
+=========================== */
+
+.giftBox{
+
+    width:180px;
+    height:180px;
+
+    position:relative;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    animation:giftFloat 3s ease-in-out infinite;
+
+}
+
+.giftBox:hover{
+
+    transform:translateY(-12px) scale(1.05);
+
+}
+
+.box{
+
+    position:absolute;
+
+    bottom:0;
+
+    width:180px;
+    height:120px;
+
+    border-radius:18px;
+
+    background:
+        linear-gradient(135deg,#ffb4d2,#ff6fae);
+
+    box-shadow:
+        0 15px 35px rgba(255,105,180,.35);
+
+}
+
+/* Vertical ribbon */
+
+.box::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:24px;
+
+    height:100%;
+
+    background:white;
+
+}
+
+/* Horizontal ribbon */
+
+.box::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:100%;
+
+    height:24px;
+
+    background:white;
+
+}
+
+.lid{
+
+    position:absolute;
+
+    width:190px;
+
+    height:45px;
+
+    top:25px;
+
+    left:-5px;
+
+    border-radius:18px;
+
+    background:
+        linear-gradient(135deg,#ff89bc,#ff4d94);
+
+    transition:.6s;
+
+}
+
+/* Big Bow */
+
+.lid::before{
+
+    content:"🎀";
+
+    position:absolute;
+
+    font-size:55px;
+
+    left:50%;
+
+    top:-32px;
+
+    transform:translateX(-50%);
+
+}
+
+.giftBox:hover .lid{
+
+    transform:rotate(-8deg) translateY(-8px);
+
+}
+
+@keyframes giftFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.lid{
+
+    position:absolute;
+
+    top:40px;
+
+    width:180px;
+
+    height:45px;
+
+    background:#ff5f9e;
+
+    border-radius:12px;
+
+    transform-origin:left;
+
+    transition:.6s;
+
+}
+
+.giftBox.open .lid{
+
+    transform:rotate(-45deg);
+
+}
+
+.locked{
+
+    opacity:.4;
+
+    pointer-events:none;
+
+}
+
+.giftBox::after{
+
+    content:"✨";
+
+    position:absolute;
+
+    font-size:24px;
+
+    right:-12px;
+
+    top:-12px;
+
+    animation:sparkle 2s infinite;
+
+}
+
+@keyframes sparkle{
+
+    0%{
+
+        opacity:0;
+
+        transform:scale(.5);
+
+    }
+
+    50%{
+
+        opacity:1;
+
+        transform:scale(1.2);
+
+    }
+
+    100%{
+
+        opacity:0;
+
+        transform:scale(.5);
+
+    }
+
+}

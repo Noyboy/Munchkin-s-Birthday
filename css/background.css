@@ -1,0 +1,143 @@
+/* ==========================================
+   BACKGROUND
+========================================== */
+
+#background{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    z-index:-10;
+}
+
+/* Animated Gradient */
+
+#gradient{
+    position:absolute;
+    inset:0;
+
+    background:
+        linear-gradient(
+        -45deg,
+        #ffffff,
+        #ffeef5,
+        #ffdbe9,
+        #fff9fc,
+        #ffe3ef);
+
+    background-size:400% 400%;
+
+    animation:gradientMove 18s ease infinite;
+}
+
+@keyframes gradientMove{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+
+/* Soft Glow */
+
+#gradient::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:700px;
+
+    height:700px;
+
+    background:rgba(255,180,220,.28);
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    left:-180px;
+
+    top:-120px;
+
+    animation:glowMove1 18s ease-in-out infinite;
+}
+
+#gradient::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:650px;
+
+    height:650px;
+
+    background:rgba(255,230,245,.35);
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    right:-180px;
+
+    bottom:-120px;
+
+    animation:glowMove2 20s ease-in-out infinite;
+}
+
+@keyframes glowMove1{
+
+    0%{
+        transform:translate(0,0);
+    }
+
+    50%{
+        transform:translate(120px,80px);
+    }
+
+    100%{
+        transform:translate(0,0);
+    }
+
+}
+
+@keyframes glowMove2{
+
+    0%{
+        transform:translate(0,0);
+    }
+
+    50%{
+        transform:translate(-100px,-70px);
+    }
+
+    100%{
+        transform:translate(0,0);
+    }
+
+}
+
+/* Background Layers */
+
+#particles,
+#balloons,
+#butterflies,
+#confetti{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+}

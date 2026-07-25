@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>MUNCHKIN</title>
+
+<!-- Google Fonts -->
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<!-- CSS -->
+
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/background.css">
+<link rel="stylesheet" href="css/intro.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/celebration.css">
+<link rel="stylesheet" href="css/gallery.css">
+<link rel="stylesheet" href="css/gifts.css">
+<link rel="stylesheet" href="css/finale.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/letters.css">
+
+
+</head>
+
+<body>
+
+<!-- Animated Background -->
+
+<div id="background">
+
+    <div id="gradient"></div>
+
+    <div id="glowLayer"></div>
+
+    <div id="sparkleLayer"></div>
+
+    <div id="balloonLayer"></div>
+
+    <div id="butterflyLayer"></div>
+
+    <div id="confettiLayer"></div>
+
+    <div id="petalLayer"></div>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero" id="heroSection">
+
+<div class="glass">
+
+<h1>
+
+Happy Birthday
+
+<span>Sadbhawna ❤️</span>
+
+</h1>
+
+<p>
+
+A small gift for the most amazing and the warmest person in my life. I hope this brings a smile to your face.
+
+</p>
+
+<button id="celebrateBtn">
+
+Click Here To Start Celebrations 🎉
+
+</button>
+
+</div>
+
+</section>
+
+<div id="introOverlay">
+
+    <div id="introBackground"></div>
+
+    <div id="giftScene">
+
+    <div id="giftGlow"></div>
+
+    <div id="magicLight"></div>
+
+    <div id="magicParticles">
+
+    <!-- Sparkles -->
+    <span class="particle sparkle">✦</span>
+    <span class="particle sparkle">✦</span>
+    <span class="particle sparkle">✦</span>
+    <span class="particle sparkle">✦</span>
+
+    <!-- Hearts -->
+    <span class="particle heart">❤</span>
+    <span class="particle heart">❤</span>
+    <span class="particle heart">❤</span>
+
+    <!-- Petals -->
+    <span class="particle petal">❀</span>
+    <span class="particle petal">❀</span>
+    <span class="particle petal">❀</span>
+
+    <!-- Stars -->
+    <span class="particle star">✧</span>
+    <span class="particle star">✧</span>
+    <span class="particle star">✧</span>
+
+    </div>
+
+    <div id="giftBox">
+
+        <div id="giftLid">
+
+            <div class="giftRibbonVertical"></div>
+            <div class="giftRibbonHorizontal"></div>
+
+            <div id="giftBow">
+                <span></span>
+                <span></span>
+            </div>
+
+        </div>
+
+        <div id="giftInside">
+
+        <div class="lightCore"></div>
+
+        <div class="lightRay ray1"></div>
+        <div class="lightRay ray2"></div>
+        <div class="lightRay ray3"></div>
+        <div class="lightRay ray4"></div>
+
+        </div>
+
+        <div id="giftBase">
+
+            <div class="giftRibbonVertical"></div>
+            <div class="giftRibbonHorizontal"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div id="countdownContainer">
+
+    <div id="countdownRing"></div>
+
+    <div id="countdown">3</div>
+
+    <p id="countdownMessage">
+
+        A Special Surprise Is Waiting...
+
+    </p>
+
+</div>
+
+<div id="magicFlash"></div>
+
+</div>
+
+<!-- PHOTOS -->
+
+<section id="gallerySection" class="hidden">
+
+    <div class="gallery-title">
+
+        <h2>Pages From a Story Still Being Written ❤️</h2>
+
+        <p>
+            Every Picture Holds a Little Piece of You 
+        </p>
+
+    </div>
+
+    <div class="gallery">
+
+        <div class="photo-card left">
+
+            <img src="assets/images/photo1.jpg" alt="Memory 1">
+
+            <h3>A Tiny Bundle of Happiness 🧸</h3>
+
+            <p>
+                Who knew this little bundle of joy would grow up to bully me so much?
+            </p>
+
+        </div>
+
+        <div class="photo-card center">
+
+            <img src="assets/images/photo2.jpg" alt="Memory 2">
+
+            <h3>A Smile That Lights Up the Day ☀️</h3>
+
+            <p>
+                A smile that can melt hearts and brighten the darkest days.
+            </p>
+
+        </div>
+
+        <div class="photo-card right">
+
+            <img src="assets/images/photo3.jpg" alt="Memory 3">
+
+            <h3>Just Being You 🌼</h3>
+
+            <p>
+                Just being you is enough to make the world a better place.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="giftSection" class="hidden">
+
+    <h2>I've Got Some Gifts For You 🎁</h2>
+
+    <p class="giftSubtitle">
+        Open them one by one...
+    </p>
+
+    <div class="giftGrid">
+
+    <div class="giftBox unlocked" data-gift="1">
+        <div class="lid"></div>
+        <div class="box"></div>
+    </div>
+
+    <div class="giftBox locked" data-gift="2">
+        <div class="lid"></div>
+        <div class="box"></div>
+    </div>
+
+    <div class="giftBox locked" data-gift="3">
+        <div class="lid"></div>
+        <div class="box"></div>
+    </div>
+
+    <div class="giftBox locked" data-gift="4">
+        <div class="lid"></div>
+        <div class="box"></div>
+    </div>
+
+    <div class="giftBox locked" data-gift="5">
+        <div class="lid"></div>
+        <div class="box"></div>
+    </div>
+
+    <div class="giftBox locked" data-gift="6">
+        <div class="lid"></div>
+        <div class="box"></div>
+    </div>
+
+    <div class="giftBox locked" data-gift="7">
+        <div class="lid"></div>
+        <div class="box"></div>
+    </div>
+
+</div>
+
+</section>
+
+<!-- LETTER POPUP -->
+
+<div id="letterPopup">
+
+    <div id="letterPaper">
+
+        <button id="closeLetter">&times;</button>
+
+        <h2 id="letterTitle"></h2>
+
+        <div id="typedLetter"></div>
+
+    </div>
+
+</div>
+
+<!-- FINAL LETTER -->
+
+<div id="finalLetterPopup">
+
+    <div id="finalLetterPaper">
+
+        <h2>One Last Letter ❤️</h2>
+
+        <div id="finalTypedText"></div>
+
+        <button id="celebrateFinalBtn">
+           Click Here to Celebrate Together 🎉
+        </button>
+
+    </div>
+
+</div>
+
+<!-- SECRET STAR -->
+
+<section id="finalSection" class="hidden">
+
+    <div id="secretStarContainer">
+
+        <div id="secretStar">
+
+    <div id="starIcon">⭐</div>
+
+    <div id="letterIcon">💌</div>
+
+        </div>
+
+        <h2>One Last Surprise...</h2>
+
+        <p>
+            Click the glowing star ❤️
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Memory Popup -->
+
+<div id="memoryPopup">
+
+    <div id="popupContent">
+
+        <button id="closePopup">&times;</button>
+
+        <img id="popupImage" src="" alt="Memory">
+
+        <h2 id="popupTitle"></h2>
+
+        <p id="popupText"></p>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+Made with ❤️
+
+especially for
+
+Sadbhawna
+
+</footer>
+
+<div id="nightSky"></div>
+
+<canvas id="fireworksCanvas"></canvas>
+
+<div id="finalGreeting">
+
+    <h1>Happy Birthday<br>Sadbhawna ❤️</h1>
+
+    <p>
+        Every picture, every gift, every word on this page was made with one hope - that today reminds you just how wonderful you are.
+        Happy Birthday, Sadbhawna. May your days always be as beautiful as your smile❤️.
+    </p>
+
+</div>
+
+<audio
+    id="bgMusic"
+    src="assets/audio/test.mp3"
+    preload="auto"
+    loop
+    controls>
+</audio>
+
+<audio id="giftOpenSound" preload="auto">
+    <source src="assets/audio/sfx/gift-open.mp3" type="audio/mpeg">
+</audio>
+
+<!-- GSAP -->
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+
+<script src="js/background.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/main.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/gifts.js"></script>
+<script src="js/letters.js"></script>
+<script src="js/star.js"></script>
+<script src="js/fireworks.js"></script>
+
+</body>
+
+</html>

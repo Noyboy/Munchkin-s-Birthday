@@ -1,0 +1,565 @@
+/* ====================================
+   SECRET STAR
+==================================== */
+
+#finalSection{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+#secretStarContainer{
+    opacity:0;
+    transform:translateY(80px);
+    transition:.8s;
+    position:relative;
+    z-index:10000;
+}
+
+#secretStarContainer.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+#secretStar{
+    font-size:110px;
+    cursor:pointer;
+    animation:starGlow 2s infinite;
+    position:relative;
+    z-index:10000;
+    pointer-events:auto;
+}
+
+@keyframes starGlow{
+
+    0%{
+
+        transform:scale(1);
+
+        filter:drop-shadow(0 0 10px gold);
+
+    }
+
+    50%{
+
+        transform:scale(1.15);
+
+        filter:drop-shadow(0 0 35px gold);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+        filter:drop-shadow(0 0 10px gold);
+
+    }
+
+}
+
+#secretStar{
+
+    position:relative;
+
+    display:inline-block;
+
+    cursor:pointer;
+
+}
+
+#starIcon{
+
+    font-size:110px;
+
+    animation:starGlow 2s infinite;
+
+}
+
+#letterIcon{
+
+    position:absolute;
+
+    bottom:-8px;
+
+    left:50%;
+
+    transform:translateX(-50%) rotate(-8deg);
+
+    font-size:48px;
+
+    animation:letterSwing 2s ease-in-out infinite;
+
+    filter:drop-shadow(0 0 8px rgba(255,255,255,.8));
+
+}
+
+@keyframes letterSwing{
+
+    0%{
+
+        transform:translateX(-50%) rotate(-8deg);
+
+    }
+
+    50%{
+
+        transform:translateX(-50%) rotate(8deg);
+
+    }
+
+    100%{
+
+        transform:translateX(-50%) rotate(-8deg);
+
+    }
+
+}
+
+/* =====================================
+   FINAL LETTER
+===================================== */
+
+#finalLetterPopup{
+
+    position:fixed;
+    inset:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+
+    overflow-y:auto;
+
+    padding:40px 20px;
+
+    background:rgba(0,0,0,.55);
+
+    backdrop-filter:blur(12px);
+
+    opacity:0;
+    visibility:hidden;
+
+    transition:.5s;
+
+    z-index:20000;
+
+}
+
+#finalLetterPopup.show{
+
+    opacity:1;
+    visibility:visible;
+
+}
+
+#finalLetterPaper{
+
+    width:min(800px,90%);
+    background:#fffdf8;
+
+    max-height:90vh;
+    overflow-y:auto;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    box-shadow:0 30px 60px rgba(0,0,0,.25);
+
+    text-align:center;
+
+    animation:letterOpen .5s ease;
+
+}
+
+#finalTypedText{
+
+    margin:35px 0;
+
+    line-height:2;
+
+    white-space:pre-wrap;
+
+    font-size:1.15rem;
+
+    color:#555;
+
+}
+
+#celebrateFinalBtn{
+
+    background:#ff5f9e;
+
+    color:white;
+
+    border:none;
+
+    padding:16px 36px;
+
+    border-radius:40px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#celebrateFinalBtn:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ============================
+   FIREWORKS
+============================ */
+
+#fireworksCanvas{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    pointer-events:none;
+
+    opacity:0;
+
+    transition:.8s;
+
+    z-index:50000;
+
+}
+
+#fireworksCanvas.show{
+
+    opacity:1;
+
+}
+
+#finalGreeting{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    color:white;
+
+    opacity:0;
+
+    transition:1.2s;
+
+    z-index:50001;
+
+    pointer-events:none;
+
+}
+
+#finalGreeting.show{
+
+    opacity:1;
+
+}
+
+#finalGreeting h1{
+
+    font-size:90px;
+
+    color:white;
+
+    text-shadow:
+        0 0 20px gold,
+        0 0 40px hotpink;
+
+}
+
+#finalGreeting p{
+
+    margin-top:30px;
+
+    max-width:700px;
+
+    font-size:1.3rem;
+
+}
+
+/* ===========================
+   NIGHT SKY
+=========================== */
+
+#nightSky{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+        radial-gradient(circle at top,#25346b 0%,#0d173b 35%,#050814 70%,#000 100%);
+
+    opacity:0;
+
+    transition:2s;
+
+    z-index:49990;
+
+    pointer-events:none;
+
+}
+
+/* Stars */
+
+#nightSky::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(#ffe08a 1.5px, transparent 1.5px);
+
+    background-size:
+        120px 120px,
+        180px 180px,
+        250px 250px;
+
+    opacity:.9;
+
+}
+
+#nightSky.show{
+
+    opacity:1;
+
+}
+
+/* ===================================
+   NIGHT SKY
+=================================== */
+
+#nightSky{
+
+    position:fixed;
+    inset:0;
+
+    background:
+    radial-gradient(circle at top,#243b7d 0%,#101b46 35%,#050814 70%,#000 100%);
+
+    opacity:0;
+
+    transition:2s;
+
+    z-index:49990;
+
+    pointer-events:none;
+
+}
+
+#nightSky::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(#ffe08a 1.5px, transparent 1.5px);
+
+    background-size:
+
+    120px 120px,
+    180px 180px,
+    250px 250px;
+
+    animation:twinkle 8s linear infinite;
+
+    opacity:.9;
+
+}
+
+#nightSky.show{
+
+    opacity:1;
+
+}
+
+@keyframes twinkle{
+
+    0%{
+
+        opacity:.5;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        opacity:.5;
+
+    }
+
+}
+
+/* ===================================
+   FIREWORKS
+=================================== */
+
+#fireworksCanvas{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    opacity:0;
+
+    transition:1s;
+
+    pointer-events:none;
+
+    z-index:50000;
+
+}
+
+#fireworksCanvas.show{
+
+    opacity:1;
+
+}
+
+/* ===================================
+   FINAL MESSAGE
+=================================== */
+
+#finalGreeting{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    color:white;
+
+    opacity:0;
+
+    transition:1.5s;
+
+    z-index:50001;
+
+    pointer-events:none;
+
+}
+
+#finalGreeting.show{
+
+    opacity:1;
+
+}
+
+#finalGreeting h1{
+
+    font-size:90px;
+
+    line-height:1.1;
+
+    color:white;
+
+    text-shadow:
+
+    0 0 15px white,
+    0 0 30px #ff5f9e,
+    0 0 60px #ff5f9e,
+    0 0 90px gold;
+
+    animation:glowText 2s ease-in-out infinite alternate;
+
+}
+
+#finalGreeting p{
+
+    margin-top:25px;
+
+    width:min(700px,90%);
+
+    font-size:1.3rem;
+
+    line-height:1.8;
+
+}
+
+@keyframes glowText{
+
+    from{
+
+        text-shadow:
+
+        0 0 10px white,
+        0 0 20px hotpink,
+        0 0 40px hotpink;
+
+    }
+
+    to{
+
+        text-shadow:
+
+        0 0 20px white,
+        0 0 40px gold,
+        0 0 70px hotpink,
+        0 0 100px white;
+
+    }
+
+}

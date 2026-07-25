@@ -1,0 +1,1019 @@
+/* ==========================================================
+   INTRO OVERLAY
+========================================================== */
+
+#introOverlay{
+
+    position:fixed;
+    inset:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+        radial-gradient(circle at top,
+        #ffeef7 0%,
+        #ffddee 45%,
+        #ffcfe6 100%);
+
+    overflow:hidden;
+
+    opacity:0;
+    visibility:hidden;
+
+    transition:
+        opacity .8s ease,
+        visibility .8s ease;
+
+    z-index:9999;
+
+}
+
+#introOverlay.active{
+
+    opacity:1;
+    visibility:visible;
+
+}
+
+
+/* ==========================================================
+   DREAMY BACKGROUND
+========================================================== */
+
+#introBackground{
+
+    position:absolute;
+    inset:0;
+
+    background:
+        radial-gradient(circle,
+        rgba(255,255,255,.35),
+        transparent 70%);
+
+    animation:glowPulse 6s ease-in-out infinite;
+
+}
+
+@keyframes glowPulse{
+
+    0%{
+        transform:scale(1);
+        opacity:.7;
+    }
+
+    50%{
+        transform:scale(1.08);
+        opacity:1;
+    }
+
+    100%{
+        transform:scale(1);
+        opacity:.7;
+    }
+
+}
+
+
+/* ==========================================================
+   CAKE SCENE
+========================================================== */
+
+#cakeScene{
+
+    position:relative;
+
+    width:340px;
+    height:380px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:5;
+
+}
+
+
+/* ==========================================================
+   CAKE
+========================================================== */
+
+#cake{
+
+    position:relative;
+
+    width:340px;
+    height:360px;
+
+}
+
+
+/* Shadow */
+
+.cake-shadow{
+
+    position:absolute;
+
+    left:50%;
+    bottom:8px;
+
+    transform:translateX(-50%);
+
+    width:240px;
+    height:32px;
+
+    border-radius:50%;
+
+    background:rgba(0,0,0,.18);
+
+    filter:blur(18px);
+
+}
+
+
+/* ==========================================================
+   TIERS
+========================================================== */
+
+.tier{
+
+    position:absolute;
+
+    left:50%;
+    transform:translateX(-50%);
+
+    overflow:hidden;
+
+    border-radius:26px;
+
+    background:
+        linear-gradient(
+            to bottom,
+            #ffeaf4,
+            #ffd6e8,
+            #ffc4dd,
+            #ffb3d4
+        );
+
+    box-shadow:
+        inset 0 8px rgba(255,255,255,.75),
+        inset 0 -14px rgba(255,160,195,.25),
+        0 15px 35px rgba(0,0,0,.12);
+
+}
+
+.tier-bottom{
+
+    width:260px;
+    height:95px;
+
+    bottom:30px;
+
+}
+
+.tier-middle{
+
+    width:200px;
+    height:80px;
+
+    bottom:112px;
+
+}
+
+.tier-top{
+
+    width:140px;
+    height:65px;
+
+    bottom:182px;
+
+}
+
+
+/* ==========================================================
+   ICING
+========================================================== */
+
+.icing{
+
+    position:absolute;
+
+    top:0;
+
+    width:100%;
+    height:22px;
+
+    background:#fffafc;
+
+    border-radius:26px;
+
+}
+
+.icing::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    right:0;
+
+    top:14px;
+    height:20px;
+
+    background:
+        radial-gradient(circle at 8% 0,#fffafc 11px,transparent 12px),
+        radial-gradient(circle at 25% 0,#fffafc 11px,transparent 12px),
+        radial-gradient(circle at 42% 0,#fffafc 11px,transparent 12px),
+        radial-gradient(circle at 60% 0,#fffafc 11px,transparent 12px),
+        radial-gradient(circle at 78% 0,#fffafc 11px,transparent 12px),
+        radial-gradient(circle at 95% 0,#fffafc 11px,transparent 12px);
+
+}
+
+
+/* ==========================================================
+   PEARLS
+========================================================== */
+
+.pearls{
+
+    position:absolute;
+
+    left:0;
+    right:0;
+
+    bottom:12px;
+
+    height:10px;
+
+}
+
+.pearls::before{
+
+    content:"";
+
+    display:block;
+
+    width:100%;
+    height:100%;
+
+    background:
+        radial-gradient(circle,#fff 3px,transparent 4px);
+
+    background-size:18px 10px;
+
+}
+
+
+/* ==========================================================
+   CANDLES
+========================================================== */
+
+#candles{
+
+    position:absolute;
+
+    left:50%;
+    bottom:248px;
+
+    transform:translateX(-50%);
+
+    width:150px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+
+}
+
+.candle{
+
+    position:relative;
+
+    width:12px;
+    height:48px;
+
+    border-radius:8px;
+
+    background:
+        repeating-linear-gradient(
+            45deg,
+            #ffffff 0px,
+            #ffffff 6px,
+            #ffd3e6 6px,
+            #ffd3e6 12px
+        );
+
+    box-shadow:
+        inset 0 2px rgba(255,255,255,.8),
+        0 3px 8px rgba(0,0,0,.15);
+
+}
+
+.candle::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+    top:-6px;
+
+    transform:translateX(-50%);
+
+    width:2px;
+    height:7px;
+
+    background:#444;
+
+}
+
+
+/* ==========================================================
+   FLAMES
+========================================================== */
+
+.flame{
+
+    position:absolute;
+
+    left:50%;
+    top:-18px;
+
+    transform:translateX(-50%);
+
+    width:14px;
+    height:20px;
+
+    border-radius:50% 50% 45% 45%;
+    border-top-left-radius:80%;
+    border-top-right-radius:80%;
+
+    background:
+        radial-gradient(circle at 50% 70%,
+        #fff7b2,
+        #ffd54d,
+        #ff9800);
+
+    filter:drop-shadow(0 0 10px rgba(255,180,60,.8));
+
+    transform-origin:center bottom;
+
+    animation:flicker .18s infinite alternate;
+
+}
+
+@keyframes flicker{
+
+    from{
+
+        transform:
+            translateX(-50%)
+            rotate(-3deg)
+            scale(1);
+
+    }
+
+    to{
+
+        transform:
+            translateX(-50%)
+            rotate(3deg)
+            scale(1.08);
+
+    }
+
+}
+
+
+/* ==========================================================
+   COUNTDOWN
+========================================================== */
+
+#countdown{
+
+    position:absolute;
+
+    top:12%;
+
+    width:100%;
+
+    text-align:center;
+
+    font-size:7rem;
+
+    font-weight:700;
+
+    color:white;
+
+    text-shadow:0 8px 20px rgba(0,0,0,.2);
+
+    opacity:0;
+
+    z-index:20;
+
+}
+
+
+/* ==========================================================
+   FLOATING
+========================================================== */
+
+@keyframes cakeFloat{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+#cakeScene{
+
+    animation:cakeFloat 4s ease-in-out infinite;
+
+}
+
+/* ==========================================================
+   REAL CAKE
+========================================================== */
+
+#cakeScene{
+
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    z-index:10;
+
+}
+
+#birthdayCake{
+
+    width:420px;
+    max-width:80vw;
+
+    user-select:none;
+    pointer-events:none;
+
+    filter:
+        drop-shadow(0 35px 45px rgba(0,0,0,.22));
+
+}
+
+#countdown{
+
+    position:absolute;
+
+    left:50%;
+    top:50%;
+
+    transform:translate(-50%, -170px);
+
+    font-size:110px;
+
+    font-weight:700;
+
+    color:white;
+
+    text-shadow:
+        0 0 20px white,
+        0 0 40px #ff8dc7,
+        0 0 60px #ffb5d8;
+
+    opacity:0;
+
+    z-index:100;
+
+    pointer-events:none;
+
+}
+
+/* ==========================================================
+   GIFT SCENE
+========================================================== */
+
+#giftScene{
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width:100%;
+    height:100%;
+
+    z-index:5;
+
+    perspective:1200px;
+
+}
+
+/* ==========================================================
+   GLOW
+========================================================== */
+
+#giftGlow{
+
+    position:absolute;
+
+    width:320px;
+    height:320px;
+
+    border-radius:50%;
+
+    background:radial-gradient(
+        circle,
+        rgba(255,180,215,.55) 0%,
+        rgba(255,180,215,.18) 45%,
+        transparent 75%
+    );
+
+    filter:blur(20px);
+
+}
+
+/* ==========================================================
+   BOX
+========================================================== */
+
+#giftBox{
+
+    position:relative;
+
+    width:220px;
+    height:220px;
+
+    transform-origin:center bottom;
+
+}
+
+/* ==========================================================
+   BASE
+========================================================== */
+
+#giftBase{
+
+    position:absolute;
+
+    bottom:0;
+
+    width:220px;
+    height:140px;
+
+    border-radius:0 0 24px 24px;
+
+    background:linear-gradient(
+        to bottom,
+        #ffb5d8,
+        #ff7fb9
+    );
+
+    box-shadow:
+        0 18px 35px rgba(0,0,0,.18),
+        inset 0 8px rgba(255,255,255,.45);
+
+    transform-origin: center bottom;
+
+}
+
+/* ==========================================================
+   LID
+========================================================== */
+
+#giftLid{
+
+    position:absolute;
+
+    top:0;
+
+    width:220px;
+    height:90px;
+
+    border-radius:22px;
+
+    background:linear-gradient(
+        to bottom,
+        #ffc9e4,
+        #ff93c5
+    );
+
+    box-shadow:
+        0 12px 24px rgba(0,0,0,.16),
+        inset 0 6px rgba(255,255,255,.45);
+
+    z-index:10;
+
+    transform-origin:center bottom;
+
+    transform-style:preserve-3d;
+
+}
+
+/* ==========================================================
+   RIBBONS
+========================================================== */
+
+.giftRibbonVertical{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:22px;
+    height:100%;
+
+    background:#fff4fb;
+
+}
+
+.giftRibbonHorizontal{
+
+    position:absolute;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:100%;
+    height:22px;
+
+    background:#fff4fb;
+
+}
+
+/* ==========================================================
+   BOW
+========================================================== */
+
+#giftBow{
+
+    position:absolute;
+
+    top:-28px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:80px;
+    height:40px;
+
+}
+
+#giftBow span{
+
+    position:absolute;
+
+    width:38px;
+    height:38px;
+
+    border-radius:50% 50% 12px 50%;
+
+    background:#fff4fb;
+
+}
+
+#giftBow span:first-child{
+
+    left:0;
+
+    transform:rotate(-35deg);
+
+}
+
+#giftBow span:last-child{
+
+    right:0;
+
+    transform:scaleX(-1) rotate(-35deg);
+
+}
+
+/* ==========================================================
+   COUNTDOWN CONTAINER
+========================================================== */
+
+#countdownContainer{
+
+    position:absolute;
+
+    left:50%;
+    top:50%;
+
+    transform:translate(-50%,-185px);
+
+    width:170px;
+    height:170px;
+
+    z-index:100;
+
+    pointer-events:none;
+
+}
+
+/* Ring */
+
+#countdownRing{
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:50%;
+
+    border:3px solid rgba(255,255,255,.75);
+
+    box-shadow:
+
+        0 0 18px rgba(255,255,255,.8),
+
+        0 0 45px rgba(255,170,215,.65);
+
+}
+
+/* Number */
+
+#countdown{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    font-size:95px;
+
+    font-weight:700;
+
+    color:white;
+
+    text-shadow:
+
+        0 0 18px white,
+
+        0 0 45px #ff9ccf;
+
+    opacity:0;
+
+}
+
+/* ==========================================================
+   COUNTDOWN MESSAGE
+========================================================== */
+
+#countdownMessage{
+
+    position:absolute;
+
+    left:50%;
+    top:-75px;
+
+    transform:translateX(-50%);
+
+    width:380px;
+
+    text-align:center;
+
+    font-size:24px;
+
+    font-weight:500;
+
+    letter-spacing:1px;
+
+    color:white;
+
+    text-shadow:
+
+        0 0 12px rgba(255,255,255,.9),
+
+        0 0 25px rgba(255,170,220,.7);
+
+    opacity:0;
+
+}
+
+/* ==========================================================
+   MAGIC LIGHT
+========================================================== */
+
+#magicLight{
+
+    position:absolute;
+
+    width:60px;
+    height:60px;
+
+    border-radius:50%;
+
+    background:radial-gradient(
+
+        circle,
+
+        white,
+
+        #ffd5ef,
+
+        transparent
+
+    );
+
+    filter:blur(18px);
+
+    opacity:0;
+
+    z-index:3;
+
+}
+
+/* ==========================================================
+   MAGICAL PARTICLES
+========================================================== */
+
+#magicParticles{
+
+    position:absolute;
+
+    left:50%;
+    top:50%;
+
+    width:0;
+    height:0;
+
+    pointer-events:none;
+
+    z-index:20;
+
+}
+
+.particle{
+
+    position:absolute;
+
+    opacity:0;
+
+    font-size:42px;
+
+    transform-origin:center;
+
+    filter:drop-shadow(0 0 12px rgba(255,255,255,.8));
+
+}
+
+.sparkle{
+
+    color:white;
+
+    text-shadow:
+        0 0 12px white,
+        0 0 24px #ffd6ef;
+
+}
+
+.heart{
+
+    color:#ff6aa9;
+
+    text-shadow:
+        0 0 12px #ff9fc8;
+
+}
+
+.petal{
+
+    color:#ffd2e8;
+
+}
+
+.star{
+
+    color:#fff6b0;
+
+    text-shadow:
+        0 0 14px gold;
+
+}
+
+/* ==========================================================
+   GIFT INSIDE
+========================================================== */
+
+#giftInside{
+
+    position:absolute;
+
+    left:50%;
+    bottom:120px;
+
+    transform:translateX(-50%);
+
+    width:150px;
+    height:90px;
+
+    overflow:visible;
+
+    z-index:2;
+
+}
+
+/* Core Light */
+
+.lightCore{
+
+    position:absolute;
+
+    left:50%;
+    top:50%;
+
+    width:35px;
+    height:35px;
+
+    transform:translate(-50%,-50%);
+
+    border-radius:50%;
+
+    background:white;
+
+    filter:blur(14px);
+
+    opacity:0;
+
+}
+
+/* Light Rays */
+
+.lightRay{
+
+    position:absolute;
+
+    left:50%;
+    bottom:0;
+
+    width:8px;
+    height:90px;
+
+    transform-origin:center bottom;
+
+    border-radius:20px;
+
+    background:linear-gradient(
+
+        to top,
+
+        rgba(255,255,255,.95),
+
+        rgba(255,190,230,.35),
+
+        transparent
+
+    );
+
+    opacity:0;
+
+}
+
+.ray1{ transform:translateX(-50%) rotate(-30deg); }
+
+.ray2{ transform:translateX(-50%) rotate(-10deg); }
+
+.ray3{ transform:translateX(-50%) rotate(10deg); }
+
+.ray4{ transform:translateX(-50%) rotate(30deg); }
+
+/* ==========================================================
+   MAGIC FLASH
+========================================================== */
+
+#magicFlash{
+
+    position:absolute;
+
+    inset:0;
+
+    background:white;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    z-index:100;
+
+}
